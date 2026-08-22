@@ -1,0 +1,519 @@
+{
+  "monitors": [
+    {
+      "id": "mon_test_123",
+      "name": "Test Monitor",
+      "url": "/api/demo-target",
+      "selectors": {
+        "container": ".product-item",
+        "name": ".product-title",
+        "price": ".price-value",
+        "rating": ".rating-badge",
+        "availability": ".stock-status",
+        "discount": ".promo-text"
+      },
+      "schema": {
+        "name": {
+          "type": "string",
+          "required": true
+        },
+        "price": {
+          "type": "number",
+          "required": true,
+          "min": 0
+        },
+        "rating": {
+          "type": "number",
+          "required": false,
+          "min": 0,
+          "max": 5
+        },
+        "availability": {
+          "type": "string",
+          "required": false
+        },
+        "discount": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "createdAt": "2026-08-22T10:31:12.402Z"
+    },
+    {
+      "id": "mon_1787394774908",
+      "name": "iphone",
+      "url": "https://www.amazon.in/iPhone-17-Pro-Max-Promotion/dp/B0FQF331K6/ref=sr_1_2_sspa?crid=1QV6SZ7Q1JP9G&dib=eyJ2IjoiMSJ9.rMduK01d7EdABmFW0LOUrx9o1NUDRqTR_Ek4CgN-5unIB7IavA-PNO2yLMT-2HuJN-2LXTQxe2D6n47LzlEkxVbFeXlCHM3-VT24yzjyEE93cH5iAIC4kkZMaKOWBZ7kFFSAJ51_P726yRjiQzybAptCSh4vqeF4gzYjNk07s8hKpfkmc4QZMzg695vHTC6aa6Be0FSqNCXS1PaMfebHm0eOWXl6OcHCqXVSLvUaLnA.9voCkzebmnX9zJwJ9ExW2AkHLbTk1O3OOUktN18YdQA&dib_tag=se&keywords=iphone%2B17%2Bpro&qid=1787394279&sprefix=ipj%2Caps%2C344&sr=8-2-spons&aref=f0IlNXU6pG&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
+      "selectors": {
+        "container": "#centerCol",
+        "name": "#productTitle",
+        "price": "#corePriceDisplay_desktop_feature_div .a-price .a-offscreen",
+        "rating": "#acrPopover .a-icon-alt",
+        "availability": "#availability",
+        "discount": "#regularprice_savings .a-color-price"
+      },
+      "schema": {
+        "name": {
+          "type": "string",
+          "required": true
+        },
+        "price": {
+          "type": "number",
+          "required": true,
+          "min": 0
+        },
+        "rating": {
+          "type": "number",
+          "required": false,
+          "min": 0,
+          "max": 5
+        },
+        "availability": {
+          "type": "string",
+          "required": false
+        },
+        "discount": {
+          "type": "string",
+          "required": false
+        }
+      },
+      "createdAt": "2026-08-22T10:32:54.908Z"
+    }
+  ],
+  "scrapers": [
+    {
+      "id": "scr_test_123",
+      "monitorId": "mon_test_123",
+      "status": "HEALTHY",
+      "successRate": 100,
+      "totalRecordsCollected": 0
+    },
+    {
+      "id": "scr_1787394774908",
+      "monitorId": "mon_1787394774908",
+      "status": "FAILED",
+      "successRate": 0,
+      "totalRecordsCollected": 0,
+      "lastRun": "2026-08-22T10:33:19.976Z"
+    }
+  ],
+  "runs": [
+    {
+      "id": "run_1787394799976",
+      "monitorId": "mon_1787394774908",
+      "timestamp": "2026-08-22T10:33:19.976Z",
+      "status": "FAILED",
+      "recordsCount": 0,
+      "collectionId": "j_mt48pbr11vg8vlxowa"
+    }
+  ],
+  "records": [],
+  "repairEvents": [
+    {
+      "id": "rep_1787394672439_4iwpq",
+      "monitorId": "mon_test_123",
+      "timestamp": "2026-08-22T10:31:12.439Z",
+      "fieldName": "discount",
+      "previousSelector": ".discount",
+      "repairedSelector": ".promo-text",
+      "recordsBefore": 0,
+      "recordsAfter": 3,
+      "confidence": 100,
+      "status": "SUCCESS",
+      "candidatesTested": [
+        {
+          "selector": ".promo-text",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": "span.promo-text",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": "span",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": "[data-price]",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": ".rating-badge",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": ".stock-status",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": ".product-title",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "h3.product-title",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "span.price-value",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "span[data-price]",
+          "validCount": 0,
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "rep_1787394672439_aehei",
+      "monitorId": "mon_test_123",
+      "timestamp": "2026-08-22T10:31:12.439Z",
+      "fieldName": "availability",
+      "previousSelector": ".availability",
+      "repairedSelector": ".stock-status",
+      "recordsBefore": 0,
+      "recordsAfter": 3,
+      "confidence": 100,
+      "status": "SUCCESS",
+      "candidatesTested": [
+        {
+          "selector": ".stock-status",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": "span.stock-status",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": ".promo-text",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "[data-price]",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": ".rating-badge",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": ".product-title",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "span.promo-text",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "h3.product-title",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "span.price-value",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "span[data-price]",
+          "validCount": 0,
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "rep_1787394672439_fv2p2",
+      "monitorId": "mon_test_123",
+      "timestamp": "2026-08-22T10:31:12.439Z",
+      "fieldName": "rating",
+      "previousSelector": ".rating",
+      "repairedSelector": ".rating-badge",
+      "recordsBefore": 0,
+      "recordsAfter": 3,
+      "confidence": 100,
+      "status": "SUCCESS",
+      "candidatesTested": [
+        {
+          "selector": ".rating-badge",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": "span.rating-badge",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": ".promo-text",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "[data-price]",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": ".stock-status",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": ".product-title",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "span.promo-text",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "h3.product-title",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "span.price-value",
+          "validCount": 0,
+          "score": 0
+        },
+        {
+          "selector": "span[data-price]",
+          "validCount": 0,
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": "rep_1787394672439_pc0s2",
+      "monitorId": "mon_test_123",
+      "timestamp": "2026-08-22T10:31:12.439Z",
+      "fieldName": "price",
+      "previousSelector": ".price",
+      "repairedSelector": ".price-value",
+      "recordsBefore": 0,
+      "recordsAfter": 3,
+      "confidence": 100,
+      "status": "SUCCESS",
+      "candidatesTested": [
+        {
+          "selector": ".price-value",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": "[data-price]",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": "span.price-value",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": "span[data-price]",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": ".rating-badge",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": "span.rating-badge",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": "span",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": ".product-title",
+          "validCount": 1,
+          "score": 33.3
+        },
+        {
+          "selector": "h3.product-title",
+          "validCount": 1,
+          "score": 33.3
+        },
+        {
+          "selector": "h3",
+          "validCount": 1,
+          "score": 33.3
+        }
+      ]
+    },
+    {
+      "id": "rep_1787394672439_cbc8e",
+      "monitorId": "mon_test_123",
+      "timestamp": "2026-08-22T10:31:12.439Z",
+      "fieldName": "name",
+      "previousSelector": ".name",
+      "repairedSelector": ".product-title",
+      "recordsBefore": 0,
+      "recordsAfter": 3,
+      "confidence": 30,
+      "status": "SUCCESS",
+      "candidatesTested": [
+        {
+          "selector": ".product-title",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": "h3.product-title",
+          "validCount": 3,
+          "score": 115
+        },
+        {
+          "selector": ".promo-text",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": ".price-value",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": "[data-price]",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": ".rating-badge",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": ".stock-status",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": "span.promo-text",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": "span.price-value",
+          "validCount": 3,
+          "score": 100
+        },
+        {
+          "selector": "span[data-price]",
+          "validCount": 3,
+          "score": 100
+        }
+      ]
+    }
+  ],
+  "activityEvents": [
+    {
+      "id": "act_1787394812253_2tyeq",
+      "timestamp": "2026-08-22T10:33:32.253Z",
+      "message": "Self-healing failed to recover extraction for \"iphone\".",
+      "type": "error"
+    },
+    {
+      "id": "act_1787394812252_mv907",
+      "timestamp": "2026-08-22T10:33:32.252Z",
+      "message": "Self-healing completed but did not result in a valid extraction schema. Changes discarded.",
+      "type": "warning"
+    },
+    {
+      "id": "act_1787394812153_7tj4b",
+      "timestamp": "2026-08-22T10:33:32.153Z",
+      "message": "Could not find a valid repair candidate for optional or required field \"discount\" (Required: false)",
+      "type": "warning"
+    },
+    {
+      "id": "act_1787394808214_neb9w",
+      "timestamp": "2026-08-22T10:33:28.214Z",
+      "message": "Generating candidate selectors for field \"discount\"...",
+      "type": "info"
+    },
+    {
+      "id": "act_1787394808213_liv83",
+      "timestamp": "2026-08-22T10:33:28.213Z",
+      "message": "Could not find a valid repair candidate for optional or required field \"availability\" (Required: false)",
+      "type": "warning"
+    },
+    {
+      "id": "act_1787394804337_eqi53",
+      "timestamp": "2026-08-22T10:33:24.337Z",
+      "message": "Generating candidate selectors for field \"availability\"...",
+      "type": "info"
+    },
+    {
+      "id": "act_1787394804336_t89ni",
+      "timestamp": "2026-08-22T10:33:24.336Z",
+      "message": "Field \"price\" successfully repaired: \"#corePriceDisplay_desktop_feature_div .a-price .a-offscreen\" -> \".celwidget\" (Score: 100%)",
+      "type": "success"
+    },
+    {
+      "id": "act_1787394801957_m0c0f",
+      "timestamp": "2026-08-22T10:33:21.957Z",
+      "message": "Generating candidate selectors for field \"price\"...",
+      "type": "info"
+    },
+    {
+      "id": "act_1787394801956_mral6",
+      "timestamp": "2026-08-22T10:33:21.956Z",
+      "message": "Detected broken fields: price, availability, discount",
+      "type": "warning"
+    },
+    {
+      "id": "act_1787394801903_fpc4m",
+      "timestamp": "2026-08-22T10:33:21.903Z",
+      "message": "Self-healing initiated for monitor: mon_1787394774908",
+      "type": "warning"
+    },
+    {
+      "id": "act_1787394801903_sdl3h",
+      "timestamp": "2026-08-22T10:33:21.903Z",
+      "message": "Extraction validation failed for \"iphone\". Initiating self-healing...",
+      "type": "warning"
+    },
+    {
+      "id": "act_1787394801903_yqehk",
+      "timestamp": "2026-08-22T10:33:21.903Z",
+      "message": "Bright Data failed, but WebPulse Native Fallback successfully retrieved page HTML and parsed elements.",
+      "type": "info"
+    },
+    {
+      "id": "act_1787394779894_87h1x",
+      "timestamp": "2026-08-22T10:32:59.894Z",
+      "message": "Starting extraction run for monitor: \"iphone\"",
+      "type": "info"
+    },
+    {
+      "id": "act_1787394774909_t0r6z",
+      "timestamp": "2026-08-22T10:32:54.909Z",
+      "message": "Created monitor: \"iphone\" for URL: https://www.amazon.in/iPhone-17-Pro-Max-Promotion/dp/B0FQF331K6/ref=sr_1_2_sspa?crid=1QV6SZ7Q1JP9G&dib=eyJ2IjoiMSJ9.rMduK01d7EdABmFW0LOUrx9o1NUDRqTR_Ek4CgN-5unIB7IavA-PNO2yLMT-2HuJN-2LXTQxe2D6n47LzlEkxVbFeXlCHM3-VT24yzjyEE93cH5iAIC4kkZMaKOWBZ7kFFSAJ51_P726yRjiQzybAptCSh4vqeF4gzYjNk07s8hKpfkmc4QZMzg695vHTC6aa6Be0FSqNCXS1PaMfebHm0eOWXl6OcHCqXVSLvUaLnA.9voCkzebmnX9zJwJ9ExW2AkHLbTk1O3OOUktN18YdQA&dib_tag=se&keywords=iphone%2B17%2Bpro&qid=1787394279&sprefix=ipj%2Caps%2C344&sr=8-2-spons&aref=f0IlNXU6pG&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
+      "type": "success"
+    }
+  ],
+  "activeDemoVersion": 1
+}
